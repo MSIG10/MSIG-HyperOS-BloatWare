@@ -64,6 +64,10 @@ Wcześniejsze wersje: Redmi Note 8 Pro, Redmi Note 12 Pro+ 5G, Redmi Note 14 Pro
 - [Universal Android Debloater Next Generation](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation)
 - [Canta](https://github.com/samolego/Canta)
 
+## Licencja
+
+[MIT](LICENSE)
+
 ---
 
 ## English
@@ -80,3 +84,5 @@ Scripts that remove bloatware from **Xiaomi / Redmi / POCO** devices running **M
 4. Choose `1` to remove or `2` to restore, then answer `yes` / `no` for each section.
 
 Apps are removed for user 0 only and their data is kept (`-k`). The main list also removes Chrome, Google Photos, YouTube, Android Auto, TalkBack (screen reader) and Device Health Services (this may break battery settings). Sign out of your Xiaomi Account before removing it. Sections marked *Not Recommended* are optional.
+
+License: [MIT](LICENSE)
