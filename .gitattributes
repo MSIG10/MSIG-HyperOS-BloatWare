@@ -1,0 +1,4 @@
+# Zachowaj konce linii bez zmian: .bat musi miec CRLF, .sh musi miec LF
+*.bat -text
+*.txt -text
+*.sh text eol=lf

@@ -1,0 +1,428 @@
+Deinstalacja niechcianych aplikacji z urządzeń:
+
+	Xiaomi / Redmi / POCO
+	MIUI / HyperOS
+	EEA / Global
+
+Wersja 1.244   (2026.12.30)
+
+Wcześniejsze wersje zostały przetestowane na urządzeniach:
+
+	Phone:
+	Redmi Note 8 Pro  EEA
+	Redmi Note 12 Pro + 5G  EEA
+	Redmi Note 14 Pro  EEA
+
+	Tablet:
+	Xiaomi Pad 5  EEA
+	Xiaomi Pad 6  EEA
+
+
+Linux
+
+	chmod +x Remove_HyperOS_BloatWare_v1.244_Linux_AutoADB.sh
+	./Remove_HyperOS_BloatWare_v1.244_Linux_AutoADB.sh
+
+	Skrypt sam zainstaluje ADB, jeśli go brakuje.
+
+Windows
+
+1. Pobierz "Remove_HyperOS_BloatWare_v1.244_Windows.bat"
+2. Włącz opcję debugowanie USB na swoim urządzeniu
+3. Podłącz urządzenie do komputera
+	(wybierz opcję przesyłanie danych)
+4. Uruchom plik .bat
+5. Jeśli brakuje ADB, skrypt zapyta, czy pobrać "platform-tools" ze strony Google.
+	Możesz też wskazać własny folder, np. C:\Users\%username%\Desktop\platform-tools
+	https://developer.android.com/tools/releases/platform-tools
+6. Potwierdź autoryzację na telefonie
+7. Wybierz tryb: 1 = usuwanie, 2 = przywracanie
+8. Gotowe
+
+
+Oznaczenia:
+
+	[OK]  wykonano
+	[--]  tej aplikacji nie ma na urządzeniu
+	[==]  aplikacja już jest (tryb przywracania)
+	[X]   błąd, powód jest podany pod spodem
+
+Aplikacje są usuwane tylko dla użytkownika 0, z opcją -k: ich dane zostają na telefonie.
+"com.android.mms" jest pomijane, jeśli na telefonie nie ma Google Messages.
+
+
+https://technastic.com/xiaomi-bloatware-list-miui/
+
+https://technolobe.com/2020/08/17/how-to-remove-bloatware-from-any-xiaomi-device
+
+
+Usuwane aplikacje z MIUI / HyperOS
+
+ ----------------------------------------------------------------------------
+ 1/8  Główna lista
+ ----------------------------------------------------------------------------
+
+ [1a/8]  Android
+
+ Android Easter Egg
+"com.android.egg"
+ SIM Toolkit
+"com.android.stk"
+ Tracking The System
+"com.android.traceur"
+ CatchLog
+"com.bsp.catchlog"
+ ----------------------------------------------------------------------------
+
+ [1b/8]  Amazon Ad
+
+ Mobile Device Information Provider
+"com.amazon.appmanager"
+ ----------------------------------------------------------------------------
+
+ [1c/8]  AppStore
+
+ My Apps
+"com.altice.android.myapps"
+ My Games
+"com.sfr.android.sfrjeux"
+ ----------------------------------------------------------------------------
+
+ [1d/8]  Facebook / Meta Ad
+
+ Meta App Manager
+"com.facebook.appmanager"
+ Meta Services
+"com.facebook.services"
+ Meta App Installer
+"com.facebook.system"
+ ----------------------------------------------------------------------------
+
+ [1e/8]  Google
+
+ Google Chrome
+"com.android.chrome"
+ Google Assistant (okgoogle)
+"com.android.hotwordenrollment.okgoogle"
+ Google Assistant (xgoogle)
+"com.android.hotwordenrollment.xgoogle"
+ Google Cross-Device Services
+"com.google.ambient.streaming"
+ Google Privacy in Advertising
+"com.google.android.adservices.api"
+ Google Switch Access
+"com.google.android.accessibility.switchaccess"
+ Google Gemini
+"com.google.android.apps.bard"
+ Google Drive
+"com.google.android.apps.docs"
+ Google Assistant (apps)
+"com.google.android.apps.googleassistant"
+ Google Health Connect Data
+"com.google.android.apps.healthdata"
+ Google News
+"com.google.android.apps.magazines"
+ Google Photos
+"com.google.android.apps.photos"
+ Google Podcasts
+"com.google.android.apps.podcasts"
+ Google Restore
+"com.google.android.apps.restore"
+ Google Personal Safety
+"com.google.android.apps.safetyhub"
+ Google Search Engine Selector
+"com.google.android.apps.setupwizard.searchselector"
+ Google One
+"com.google.android.apps.subscriptions.red"
+ Google Meet
+"com.google.android.apps.tachyon"
+ Google Device Health Services
+"com.google.android.apps.turbo"
+ Google Digital Wellbeing
+"com.google.android.apps.wellbeing"
+ Google YouTube Music
+"com.google.android.apps.youtube.music"
+ Google Android System Intelligence
+"com.google.android.as"
+ Google Private Compute Services
+"com.google.android.as.oss"
+ Google Market Feedback Agent
+"com.google.android.feedback"
+ Google Location History
+"com.google.android.gms.location.history"
+ Google Family Link
+"com.google.android.gms.supervision"
+ Google Search
+"com.google.android.googlequicksearchbox"
+ Google Health Connect
+"com.google.android.healthconnect.controller"
+ Google TalkBack
+"com.google.android.marvin.talkback"
+ Google One Time Init
+"com.google.android.onetimeinitializer"
+ Google Personalization
+"com.google.android.ondevicepersonalization.services"
+ Google Personal Safety Plug-in
+"com.google.android.overlay.gmsconfig.personalsafety"
+ Google Partner Setup
+"com.google.android.partnersetup"
+ Google Android Auto
+"com.google.android.projection.gearhead"
+ Google TV
+"com.google.android.videos"
+ Google YouTube
+"com.google.android.youtube"
+ Google Play Services for AR
+"com.google.ar.core"
+ Google Lens
+"com.google.ar.lens"
+ Google Main Components Ad
+"com.google.mainline.adservices"
+ ----------------------------------------------------------------------------
+
+ [1f/8]  MediaTek
+
+ MediaTek EngineerMode
+"com.mediatek.engineermode"
+ MediaTek Settings Res Overlay
+"com.mediatek.MtkSettingsResOverlay"
+ MediaTek Settings Provider Res Overlay
+"com.mediatek.SettingsProviderResOverlay"
+ MediaTek System UI Res Overlay
+"com.mediatek.systemuiresoverlay"
+ ----------------------------------------------------------------------------
+
+ [1g/8]  Microsoft Ad
+
+ Microsoft Connect Windows
+"com.microsoft.appmanager"
+ Microsoft Device Integration Service
+"com.microsoft.deviceintegrationservice"
+ Microsoft SDK
+"com.microsoftsdk.crossdeviceservicebroker"
+ ----------------------------------------------------------------------------
+
+ [1h/8]  NetStore / Operatorzy
+
+ T-Mobile App Selector
+"com.aura.oobe.deutsche"
+ Vodafone AppBox
+"com.aura.oobe.vodafone"
+ Bouygues Telecom AppCloud
+"com.dti.bouyguestelecom"
+ Telefonica Mobile Service
+"com.dti.telefonica"
+ App Cloud (Hutchison)
+"com.ironsource.appcloud.oobe.hutchison"
+ Orange Manual Selector
+"com.orange.aura.oobe"
+ Orange App Center
+"com.orange.update"
+ Telekom AppStarter
+"de.telekom.appstarter"
+ Telekom AppEnabler
+"de.telekom.tsc"
+ ----------------------------------------------------------------------------
+
+ [1i/8]  Opera Ad
+
+ Opera Preinstall Data
+"com.opera.preinstall"
+ ----------------------------------------------------------------------------
+
+ [1j/8]  Xiaomi / MIUI / HyperOS
+
+ Xiaomi PlayAutoInstalls OEM
+"android.autoinstalls.config.Xiaomi.model"
+ Xiaomi Mi Browser WPS
+"cn.wps.xiaomi.abroad.lite"
+ Xiaomi Messaging
+"com.android.mms"
+ Xiaomi Input Settings Overlay
+"com.android.inputsettings.overlay.miui"
+ Xiaomi Download UI
+"com.android.providers.downloads.ui"
+ Xiaomi Mi Browser
+"com.mi.globalbrowser"
+ Xiaomi Global Shop
+"com.mi.global.shop"
+ Xiaomi App Vault
+"com.mi.globalminusscreen"
+ Xiaomi Mi Link
+"com.milink.service"
+ Xiaomi Mi Ditto
+"com.miui.accessibility"
+ Xiaomi Fashion Gallery
+"com.miui.android.fashiongallery"
+ Xiaomi Analytics
+"com.miui.analytics"
+ Xiaomi Backup
+"com.miui.backup"
+ Xiaomi Bug Report
+"com.miui.bugreport"
+ Xiaomi Compass
+"com.miui.compass"
+ Xiaomi Cloud Backup
+"com.miui.cloudbackup"
+ Xiaomi Cloud Service
+"com.miui.cloudservice"
+ Xiaomi Daemon
+"com.miui.daemon"
+ Xiaomi Bokeh
+"com.miui.extraphoto"
+ Xiaomi MiCloudSync
+"com.miui.micloudsync"
+ Xiaomi Service and Opinions
+"com.miui.miservice"
+ Xiaomi Mi Share
+"com.miui.mishare.connectivity"
+ Xiaomi System Quality Monitoring
+"com.miui.misightservice"
+ Xiaomi MSA
+"com.miui.msa.global"
+ Xiaomi Notes
+"com.miui.notes"
+ Xiaomi Phone Carriers Overlay Vodafone
+"com.miui.phone.carriers.overlay.vodafone"
+ Xiaomi Settings RRO Hide StatusBar
+"com.miui.settings.rro.device.hide.statusbar.overlay"
+ Xiaomi Settings RRO Device Type
+"com.miui.settings.rro.device.type.overlay"
+ Xiaomi Weather
+"com.miui.weather2"
+ Xiaomi Phone Book
+"com.miui.yellowpage"
+ SoterService (China only)
+"com.tencent.soter.soterserver"
+ Xiaomi AI Subtitles (China only)
+"com.xiaomi.aiasst.vision"
+ Xiaomi Bullet Screen (China only)
+"com.xiaomi.barrage"
+ Xiaomi Calendar
+"com.xiaomi.calendar"
+ Xiaomi CameraTools
+"com.xiaomi.cameratools"
+ Xiaomi Game Center
+"com.xiaomi.glgm"
+ Xiaomi ShareMe (File Sharing)
+"com.xiaomi.midrop"
+ Xiaomi GetApps
+"com.xiaomi.mipicks"
+ Xiaomi Mirror
+"com.xiaomi.mirror"
+ Xiaomi Rueban MTB
+"com.xiaomi.mtb"
+ Xiaomi Payment
+"com.xiaomi.payment"
+ Xiaomi Scanner
+"com.xiaomi.scanner"
+ Xiaomi SIM Activate (China only)
+"com.xiaomi.simactivate.service"
+ IFAAService (China only)
+"org.ifaa.aidl.manager"
+ Xiaomi MiPayService (China only)
+"org.mipay.android.manager"
+ ----------------------------------------------------------------------------
+
+ ----------------------------------------------------------------------------
+ Opcje dodatkowe / Optional Settings
+ ----------------------------------------------------------------------------
+
+ [2/8]  Tablet / No SIM  (Not Recommended)
+
+ Google Contacts
+"com.google.android.contacts"
+ Google Messages
+"com.google.android.apps.messaging"
+ ----------------------------------------------------------------------------
+
+ [3/8]  Xiaomi Account
+
+ Xiaomi Account
+"com.xiaomi.account"
+ ----------------------------------------------------------------------------
+
+ [4/8]  Xiaomi Music
+
+ Xiaomi Mi Music
+"com.miui.player"
+ ----------------------------------------------------------------------------
+
+ [5/8]  Xiaomi Video
+
+ Xiaomi Mi Video
+"com.miui.videoplayer"
+ ----------------------------------------------------------------------------
+
+ [6/8]  File Manager  (Not Recommended)
+
+ Xiaomi File Manager
+"com.mi.android.globalFileexplorer"
+ ----------------------------------------------------------------------------
+
+ [7/8]  Camera  (Not Recommended)
+
+ Xiaomi Camera
+"com.android.camera"
+ ----------------------------------------------------------------------------
+
+ [8/8]  Ultra Advance - Remove System Apps  (Not Recommended)
+
+ Asystent dotyku
+"com.miui.touchassistant"
+ managedprovisioning.overlay
+"com.android.managedprovisioning.overlay"
+ microdroid.empty_payload
+"com.android.microdroid.empty_payload"
+ providers.partnerbookmarks
+"com.android.providers.partnerbookmarks"
+ accessibility.accessibilitymenu
+"com.android.systemui.accessibility.accessibilitymenu"
+ overlay.miui
+"com.android.systemui.overlay.miui"
+ federatedcompute
+"com.google.android.federatedcompute"
+ gbaservice
+"com.mediatek.gbaservice"
+ voiceunlock
+"com.mediatek.voiceunlock"
+ system.overlay
+"com.miui.system.overlay"
+ modemdebug
+"com.modemdebug"
+ touchservice
+"com.xiaomi.touchservice"
+ DebugLoggerUI
+"com.debug.loggerui"
+ Fingerprint test
+"com.goodix.gftest"
+ Konfiguracja punktu dostepowego OTA
+"com.wdstechnology.android.kryten"
+ LocationEM2
+"com.mediatek.lbs.em2.ui"
+ MDMConfig
+"com.mediatek.mdmconfig"
+ MDMLSample
+"com.mediatek.mdmlsample"
+ Mi Connect
+"com.xiaomi.mi_connect_service"
+ MiTrustService
+"com.xiaomi.trustservice"
+ Noto Serif / Source Sans Pro
+"com.android.theme.font.notoserifsource"
+ Polecenie glosowe
+"com.mediatek.voicecommand"
+ Schowek i czeste zwroty
+"com.miui.phrase"
+ Sensor Test Tool
+"com.fingerprints.sensortesttool"
+ textaction
+"com.miuix.editor"
+ Xiaomi Service Framework Keeper
+"com.xiaomi.xmsfkeeper"
+ YGPS
+"com.mediatek.ygps"
+ ----------------------------------------------------------------------------
+
+
+2026.12.30		MSIG Software
